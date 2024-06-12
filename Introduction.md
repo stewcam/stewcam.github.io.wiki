@@ -1,3 +1,1 @@
-# Introduction
-
 Introductory topic
