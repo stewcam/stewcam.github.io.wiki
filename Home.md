@@ -1,6 +1,6 @@
 # Home
 
 Homepage
-# Topic #1
+# Home
 
-First topic
+Homepage
