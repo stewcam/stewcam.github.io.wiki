@@ -1,6 +1,3 @@
 # Home
 
 Homepage
-# Home
-
-Homepage
