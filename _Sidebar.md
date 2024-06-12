@@ -1,4 +1,4 @@
-# GitHub Wiki tester
+# GitHub Wiki Test
 
 ## Table of contents
 
